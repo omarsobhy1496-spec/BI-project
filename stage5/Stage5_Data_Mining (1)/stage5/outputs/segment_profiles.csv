@@ -1,0 +1,5 @@
+segment,customers,recency_days,frequency,median_spend,revenue,avg_review,late_rate,customer_share,revenue_share
+Lapsed customers,26964,425.5908,1.0,98.135,3221666.33,4.2188,0.05,0.2888,0.2089
+Recent high spenders,27851,173.62,1.0,210.41,8864310.36,4.0373,0.1014,0.2983,0.5749
+Recent low spenders,35742,147.8821,1.0,66.01,2469609.6,4.1909,0.0906,0.3828,0.1602
+Repeat customers,2801,220.2945,2.1139,225.55,864187.46,4.2056,0.0701,0.03,0.056
